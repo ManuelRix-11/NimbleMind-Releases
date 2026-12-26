@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="frontend/public/logo-icon.png" alt="NimbleMind" width="76" height="76" />
+  <img src="/logo-icon.png" alt="NimbleMind" width="76" height="76" />
 </p>
 
 <h1 align="center">NimbleMind.</h1>
