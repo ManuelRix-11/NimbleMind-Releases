@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="/logo.png" alt="NimbleMind" width="76" height="76" />
+  <img src="frontend/public/logo-icon.png" alt="NimbleDex" width="76" height="76" />
 </p>
 
-<h1 align="center">NimbleMind.</h1>
+<h1 align="center">NimbleDex.</h1>
 
 <p align="center">
   Un tavolo di studio per i tuoi file locali.<br />
@@ -31,14 +31,14 @@ I pacchetti ufficiali vengono pubblicati nelle **Releases** per tutte le piattaf
 | Windows | Installer `.exe` (Velopack) | Windows 10 / 11 (64-bit) |
 | Android | `.apk` | Android |
 
-> Vai nella sezione **[Releases](https://github.com/ManuelRix-11/NimbleMind-Releases/releases/latest)** per scaricare l'ultima versione disponibile.
+> Vai nella sezione **[Releases](https://github.com/ManuelRix-11/NimbleDex-Releases/releases/latest)** per scaricare l'ultima versione disponibile.
 
 ---
 
 ## Funzionalità
 
 - **Cartelle locali, risposte con fonti**
-  Assegna una cartella a ogni materia o progetto. NimbleMind legge PDF, Markdown e appunti direttamente dal tuo computer e risponde citando i passaggi utilizzati.
+  Assegna una cartella a ogni materia o progetto. NimbleDex legge PDF, Markdown e appunti direttamente dal tuo computer e risponde citando i passaggi utilizzati.
 
 - **Quaderni continui ed esportabili**
   Salva i passaggi utili dalla chat in ordine cronologico nel quaderno della raccolta, con testo e blocchi di codice formattati. Con un clic puoi comporre tutto in un unico documento Markdown o esportarlo in PDF.
@@ -46,8 +46,8 @@ I pacchetti ufficiali vengono pubblicati nelle **Releases** per tutte le piattaf
 - **Grafo tra documenti e note**
   Documenti e appunti vivono nello stesso grafo: vedi subito da quale fonte nasce ogni nota e navighi i collegamenti senza perdere il contesto.
 
-- **Companion Android (piano Pro)**
-  Con lo stesso account ritrovi raccolte, chat, quaderni e grafo anche sul telefono, con sincronizzazione in tempo reale tra desktop e mobile.
+- **Companion Android (incluso in Free)**
+  Con lo stesso account ritrovi raccolte, note, quaderni e grafo anche sul telefono, con sincronizzazione in tempo reale tra desktop e mobile. Con il piano **Pro** hai anche la chat AI inclusa direttamente da Android.
 
 - **Flessibilità sui modelli**
   Lavora completamente offline con **Ollama** o **LM Studio**, collega le tue chiavi API (**Google Gemini**, **OpenAI**, **Groq**) oppure attiva il piano **Pro** con modelli e OCR inclusi.
@@ -58,9 +58,8 @@ I pacchetti ufficiali vengono pubblicati nelle **Releases** per tutte le piattaf
 
 | Piano | Prezzo | Cosa include |
 | :--- | :--- | :--- |
-| **Free** | `0 €` | Fino a 3 raccolte locali, 15 documenti per raccolta, file fino a 25 MB, quaderni e grafo in locale. Con modelli locali o tue chiavi API. |
-| **Plus** | `9,99 €` una tantum | Raccolte e documenti illimitati, file fino a 200 MB in locale. Nessun abbonamento né rinnovi automatici. |
-| **Pro** | `7,99 € / mese` o `87 € / anno` | Tutto il piano Plus più modelli LLM ed embedding inclusi, OCR automatico per PDF scansionati o scritti a mano e sincronizzazione desktop ↔ Android in tempo reale. |
+| **Free** | `0 €` | Raccolte e documenti illimitati, file fino a 200 MB, quaderni, esportazione MD/PDF, grafo e sync desktop ↔ Android in tempo reale. Con modelli locali o tue chiavi API. |
+| **Pro** | `7,99 € / mese` o `87 € / anno` | Tutto il piano Free più modelli LLM ed embedding inclusi (su desktop e Android) e OCR automatico per PDF scansionati o scritti a mano. |
 
 ---
 
@@ -76,14 +75,14 @@ I tuoi PDF, file Markdown e quaderni esportati rimangono sempre tuoi e leggibili
 
 ## Domande frequenti
 
-**Come attivo una chiave di licenza Plus?**
-Dopo l'acquisto, inserisci la chiave direttamente nelle impostazioni dell'app desktop (sezione Piano / Licenza). Non ci sono rinnovi automatici.
+**Come attivo una chiave di licenza Pro?**
+Dopo l'acquisto, inserisci la chiave direttamente nelle impostazioni dell'app desktop (sezione Piano / Licenza). Si collega al tuo account e sblocca Pro anche su Android.
 
 **Serve il piano Pro per usare l'app su Android?**
-La sincronizzazione in tempo reale di chat, quaderni e grafo tra desktop e Android è inclusa nel piano Pro.
+No: la sincronizzazione in tempo reale di note, quaderni e grafo tra desktop e Android è inclusa anche nel piano Free. Pro aggiunge la chat AI inclusa anche da telefono, i modelli cloud su desktop e l'OCR automatico per PDF scritti a mano.
 
 **Cosa succede se disdico Pro?**
-Tornando al piano Free o Plus non perdi i file locali né i quaderni già esportati sul tuo disco.
+Tornando al piano Free non perdi nessun file locale né alcun limite sulle tue raccolte.
 
 **macOS è supportato?**
 Non è ancora disponibile nella versione corrente (`v0.1.0`).
@@ -96,4 +95,4 @@ Per segnalare bug o proporre miglioramenti apri una issue nella repository pubbl
 
 ---
 
-<sub>© 2026 Emanuele Ragozzini · NimbleMind</sub>
+<sub>© 2026 NimbleRaccoon Works · NimbleDex</sub>
