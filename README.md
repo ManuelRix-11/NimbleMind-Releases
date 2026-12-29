@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="frontend/public/logo-icon.png" alt="NimbleDex" width="76" height="76" />
+  <img src="logo.png" alt="NimbleDex" width="76" height="76" />
 </p>
 
 <h1 align="center">NimbleDex.</h1>
